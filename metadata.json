@@ -1,0 +1,6 @@
+{
+  "name": "Praveen - second face",
+  "description": "A professional Android screen mirroring, remote control, and device management application with ultra-low latency, file transfers, and device monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
